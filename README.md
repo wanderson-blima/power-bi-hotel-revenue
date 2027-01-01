@@ -31,8 +31,8 @@ São cinco telas, que mostram de onde vem a receita, quais agências e canais ma
 
 Os dados foram entregues pela Enterprise DNA para o desafio, sem relação com nenhuma empresa em que trabalhei.
 
-## Resultado no desafio
+## Prêmio
 
 <img src="imagens/resultado-challenge-22.jpg" width="640" alt="Imagem do resultado do Power BI Challenge 22, com o título Runners up, o nome Wanderson Barbosa e uma tela do relatório">
 
-"Runners up" são os segundos colocados. O anúncio dos três indicados a vencedor geral está [no vídeo do resultado](https://www.youtube.com/watch?v=GG8qE8WjlN8&t=145s), em inglês, a partir de 2:24.
+O relatório ficou em 2º lugar na categoria Non-Member, e "Runners up" são os segundos colocados. O anúncio dos três indicados a vencedor geral está [no vídeo do resultado](https://www.youtube.com/watch?v=GG8qE8WjlN8&t=145s), em inglês, a partir de 2:24.
